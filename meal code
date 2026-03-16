@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Home Food Mess</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(270deg,#fff4e6,#e8ffe8,#fff0cc);
+background-size:600% 600%;
+animation:bgmove 15s infinite;
+overflow-x:hidden;
+}
+
+@keyframes bgmove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+header{
+text-align:center;
+padding:40px;
+font-size:36px;
+font-weight:bold;
+color:#333;
+}
+
+.tagline{
+text-align:center;
+font-size:18px;
+margin-bottom:40px;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+transition:.4s;
+position:relative;
+}
+
+.card:hover{
+transform:scale(1.07);
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.price{
+margin:10px;
+color:#e64a19;
+font-weight:bold;
+}
+
+.steam{
+position:absolute;
+top:10px;
+left:50%;
+width:6px;
+height:20px;
+background:white;
+opacity:.5;
+border-radius:50%;
+animation:steam 2s infinite;
+}
+
+@keyframes steam{
+0%{transform:translateY(0);opacity:.4}
+100%{transform:translateY(-25px);opacity:0}
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.builder{
+background:white;
+padding:30px;
+max-width:500px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+select,input{
+width:100%;
+padding:12px;
+margin-top:10px;
+margin-bottom:15px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:14px;
+background:#ff5722;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+width:100%;
+}
+
+button:hover{
+background:#e64a19;
+}
+
+.result{
+margin-top:15px;
+background:#e8f5e9;
+padding:15px;
+border-radius:5px;
+display:none;
+}
+
+.contact{
+text-align:center;
+padding:40px;
+font-size:18px;
+}
+
+.water{
+width:100%;
+height:80px;
+background:linear-gradient(90deg,#4fc3f7,#0288d1);
+animation:waterflow 4s linear infinite;
+}
+
+@keyframes waterflow{
+0%{background-position:0 0}
+100%{background-position:200px 0}
+}
+
+.grass{
+position:fixed;
+bottom:0;
+width:100%;
+height:80px;
+background:#2e7d32;
+overflow:hidden;
+}
+
+.blade{
+position:absolute;
+bottom:0;
+width:3px;
+background:#4caf50;
+transform-origin:bottom;
+animation:sway 3s infinite;
+}
+
+@keyframes sway{
+0%{transform:rotate(-6deg)}
+50%{transform:rotate(6deg)}
+100%{transform:rotate(-6deg)}
+}
+
+.rice{
+position:fixed;
+top:-10px;
+font-size:12px;
+animation:ricefall linear infinite;
+opacity:.5;
+}
+
+@keyframes ricefall{
+0%{transform:translateY(-10px)}
+100%{transform:translateY(110vh)}
+}
+
+.roti{
+position:fixed;
+font-size:28px;
+opacity:.15;
+animation:rotifloat 20s linear infinite;
+}
+
+@keyframes rotifloat{
+0%{transform:translateY(110vh) rotate(0)}
+100%{transform:translateY(-120vh) rotate(360deg)}
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:120px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>Organic Home Food Mess 🍲</header>
+<div class="tagline">Traditional Home Food • Build Your Thali</div>
+
+<div class="menu">
+
+<div class="card">
+<div class="steam"></div>
+<img src="https://images.unsplash.com/photo-1604908177522-0404e0ef0c0e">
+<h3>Fish Curry</h3>
+<div class="price">₹120</div>
+</div>
+
+<div class="card">
+<div class="steam"></div>
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<h3>Chicken Curry</h3>
+<div class="price">₹150</div>
+</div>
+
+<div class="card">
+<div class="steam"></div>
+<img src="https://images.unsplash.com/photo-1589308078059-be1415eab4c3">
+<h3>Egg Curry</h3>
+<div class="price">₹120</div>
+</div>
+
+<div class="card">
+<div class="steam"></div>
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+<h3>Paneer Masala</h3>
+<div class="price">₹160</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604909052743-94e838986d24">
+<h3>Chicken Biryani</h3>
+<div class="price">₹190</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617196039897-bdf4d3a4c3f2">
+<h3>Veg Thali</h3>
+<div class="price">₹110</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1625943555419-56a2cb596640">
+<h3>Dal Rice</h3>
+<div class="price">₹100</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617191518504-c5e0fba9c4ef">
+<h3>Fish Fry Meal</h3>
+<div class="price">₹170</div>
+</div>
+
+</div>
+
+<div class="water"></div>
+
+<div class="section">
+
+<div class="builder">
+<h2>Build Your Thali</h2>
+
+<form id="mealForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<select>
+<option>Lunch</option>
+<option>Dinner</option>
+</select>
+
+<select>
+<option>Normal Rice</option>
+<option>Extra Rice</option>
+<option>Brown Rice</option>
+</select>
+
+<select>
+<option>Chicken Curry</option>
+<option>Fish Curry</option>
+<option>Egg Curry</option>
+<option>Paneer</option>
+</select>
+
+<select>
+<option>No Addon</option>
+<option>Boiled Egg</option>
+<option>Salad</option>
+<option>Ice Cream</option>
+</select>
+
+<button>Reserve Meal</button>
+
+</form>
+
+<div class="result" id="result"></div>
+
+</div>
+
+</div>
+
+<div class="contact">
+📞 Call / WhatsApp: +91 9957095900<br>
+📧 angshu.cyber@gmail.com
+</div>
+
+<a class="whatsapp" href="https://wa.me/919957095900">Order on WhatsApp</a>
+
+<div class="grass" id="grass"></div>
+
+<script>
+
+const result=document.getElementById("result")
+
+document.getElementById("mealForm").addEventListener("submit",function(e){
+e.preventDefault()
+result.style.display="block"
+result.innerHTML="🍚 Your thali is reserved!"
+})
+
+const grass=document.getElementById("grass")
+
+for(let i=0;i<120;i++){
+let blade=document.createElement("div")
+blade.className="blade"
+blade.style.left=Math.random()*100+"%"
+blade.style.height=30+Math.random()*40+"px"
+blade.style.animationDuration=2+Math.random()*2+"s"
+grass.appendChild(blade)
+}
+
+for(let i=0;i<80;i++){
+let rice=document.createElement("div")
+rice.className="rice"
+rice.innerHTML="•"
+rice.style.left=Math.random()*100+"%"
+rice.style.animationDuration=5+Math.random()*6+"s"
+document.body.appendChild(rice)
+}
+
+for(let i=0;i<15;i++){
+let roti=document.createElement("div")
+roti.className="roti"
+roti.innerHTML="🫓"
+roti.style.left=Math.random()*100+"%"
+roti.style.animationDuration=15+Math.random()*20+"s"
+document.body.appendChild(roti)
+}
+
+</script>
+
+</body>
+</html>
